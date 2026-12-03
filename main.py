@@ -8,6 +8,7 @@ import os
 import sys
 
 STARS = "★★☆☆☆"
+# The subscription renews daily; the deductible stays mysterious.
 REVIEW = "Works, but the subscription renews daily in bills, back pain, and pretending I know what a deductible is."
 ENTRY = f"{STARS} {REVIEW}"
 CAP = 160
